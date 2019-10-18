@@ -1,0 +1,48 @@
+* {
+    font-family: -system-ui,-apple-system,BlinkMacSystemFont,segoe ui,Roboto,Helvetica,Arial,sans-serif,apple color emoji,segoe ui emoji,segoe ui symbol;
+}
+html {
+    scroll-behavior: smooth;
+}
+h1 {
+    text-align: center;
+}
+div#cats, div#dogs {
+    width: 93%;
+    border-radius: 16px;
+    padding: 5px;
+    padding-left: 10px;
+    margin: 0 auto;
+    transition: 5s;
+}
+div#cats {
+    border: 5px dashed yellow;
+}
+div#dogs {
+    margin-top: 32px;
+    border: 5px dashed #ff7c00;
+}
+div h2 {
+    color: #00b379;
+    border-bottom: 1px solid #bdbdbd;
+    margin: 10px 5px;
+}
+p img {
+    height: 60px;
+    float: right;
+    padding-right: 10px;
+}
+p img:hover {
+    cursor: pointer;
+}
+#url a {
+    text-decoration: none;
+    font-size: 20px;
+    display: block;
+    margin-top: 20px;
+    display: block;
+}
+#url {
+    margin-bottom: 1000px;
+    text-align: center;
+}

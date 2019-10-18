@@ -1,0 +1,56 @@
+h1 {
+	text-transform: uppercase;
+}
+#menu {
+	border: 3px #ABAB11 solid;
+    width: 37%;
+    border-radius: 20px;
+    padding: 20px;
+    font-family: sans-serif;
+}
+#menu h1 {
+	font-size: 150%;
+	color: rgb(133, 36, 12);
+}
+ul li {
+	list-style: none;
+    margin-left: -30px;
+    position: relative;
+    width: 74%;
+}
+ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 7px;
+    color: #3792b3;
+    display: block;
+    word-wrap: break-word;
+}
+hr {
+	border: 1px gray solid;
+    opacity: .3;
+    width: 100%;
+    margin-top: -20px;
+}
+ul li a::after {
+	content: '';
+	position: absolute;
+	height: 2px;
+	background-color: red;
+	bottom: 0;
+	left: 0%;
+	width: 0%;
+	transition: .5s;
+}
+ul a:hover::after {
+	width: 100%;
+}
+ul span {
+    color: #9c836e;
+    position: absolute;
+    right: -100px;
+    top: 10px;
+}
+span img{
+	width: 17px;
+}

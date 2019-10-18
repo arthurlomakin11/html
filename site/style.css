@@ -1,0 +1,504 @@
+@font-face {
+    font-family: OpenSansRegular;
+    src: url(Open_Sans/OpenSans-Regular.ttf);
+}
+
+@font-face {
+    font-family: OpenSansBold;
+    src: url(Open_Sans/OpenSans-Bold.ttf);
+}
+
+@font-face {
+    font-family: OpenSansSemiBold;
+    src: url(Open_Sans/OpenSans-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: OpenSansLight;
+    src: url(Open_Sans/OpenSans-Light.ttf);
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+.header {
+    height: 50px;
+    background: #74afc8;
+}
+
+.container1 {
+    display: flex;
+    justify-content: stretch;
+}
+
+.language_and_currency {
+    color: #cdf2fe;
+    font-family: "OpenSansRegular";
+    font-size: 13pt;
+}
+
+#white_container_select1 {
+    color: white;
+    font-family: "OpenSansRegular";
+    font-size: 13pt;
+    border: 0px;
+    background: transparent;
+}
+
+#white_container_select2 {
+    background: transparent;
+    border: 0px;
+    color: white;
+    font-family: "OpenSansRegular";
+    font-size: 13pt;
+}
+
+#white_container_select option {
+    color: black;
+}
+
+#language {
+    margin-left: 100px;
+}
+
+.container2 {
+    display: flex;
+    justify-content: stretch;
+    float: right;
+    margin-top: -23px;
+    margin-right: 100px;
+    font-family: "OpenSansRegular";
+    text-decoration: none;
+    color: white;
+}
+
+.header option {
+    color: #000000;
+}
+
+.container2 a {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.container2 div {
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.container1 div {
+    margin-top: 10px;
+}
+
+.center_header,
+.search_header {
+    display: flex;
+}
+
+.center_header {
+    margin-left: 90px;
+    margin-right: 89px;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+#submit {
+    background: url(search.png);
+    background-size: cover;
+    border: 0px;
+    height: 15px;
+    width: 16px;
+    margin-left: -25px;
+    z-index: 100;
+}
+
+#logo {
+    font-family: "OpenSansBold";
+    font-size: 34pt;
+    color: #666666;
+}
+
+#icon {
+    background: transparent;
+}
+
+.header_nav {
+    color: #666666;
+    font-size: 11pt;
+    font-family: OpenSansSemiBold;
+    text-decoration: none !important;
+    margin-top: 20px;
+}
+
+#header_nav {
+    margin-top: 20px;
+    word-spacing: 28px;
+    margin-right: 127px;
+}
+
+#search {
+    color: #cccccc;
+    font-family: OpenSansSemiBold;
+    border: 1px solid #c5c5c5c5;
+    height: 31px;
+    width: 193px;
+}
+
+form {
+    margin-top: 13px;
+    transform: translate(-135px, 0px);
+    margin-right: 137px;
+}
+
+.cart {
+    color: #666666;
+    font-size: 11pt;
+    font-family: OpenSansSemiBold;
+    margin-top: 20px;
+}
+
+.producs {
+    margin-left: -115px;
+    height: 45px;
+    margin-right: 74px;
+    margin-top: 7px;
+}
+
+#producs2 {
+    margin-left: -63px;
+    margin-right: 10px;
+}
+
+.banner {
+    background: url(sunglasses.png);
+    background-size: cover;
+    height: 645px;
+}
+
+.banner_text {
+    font-family: OpenSansLight;
+    font-size: 25pt;
+    background: rgba(99, 96, 89, 0.7);
+    width: 273px;
+    color: white;
+    text-align: center;
+    transform: translate(300px ,-500px);
+}
+
+.banner_text2 {
+    margin-top: 5px;
+    font-family: OpenSansBold;
+    width: 287px;
+    font-size: 23pt;
+}
+
+.arrow-left img {
+    transform: rotateY(179deg);
+    margin-left: 12px;
+    margin-top: 10px;
+}
+
+.arrow-left {
+    background: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    margin-top: 121px;
+    margin-left: 100px;
+}
+
+.arrow-right {
+    background: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    margin-left: 1717px;
+    margin-top: -57px;
+}
+
+.arrow-right img {
+    margin-left: 17px;
+    margin-top: 10px;
+}
+
+.cross_out {
+    text-decoration: line-through;
+    font-size: 11pt;
+    margin-right: 4px;
+    margin-top: 5px;
+}
+
+.producs_featured {
+    font-family: OpenSansRegular;
+    margin-top: 10px;
+}
+
+#tittle_producs_featured {
+    font-family: OpenSansRegular;
+    font-size: 20pt;
+    margin-left: 77px;
+    color: #635f57;
+    margin-top: -27px;
+}
+
+.green {
+    color: #8daf36;
+    font-size: 15pt;
+    justify-content: left !important;
+}
+
+a:hover {
+    text-decoration: none !important;
+}
+
+.Featured_Products {
+    width: 1319px;
+}
+
+.producs_featured img {
+    height: 200px;
+    width: 215px;
+    margin-top: 10px;
+}
+
+.col {
+    margin-left: 30px;
+    flex-grow: 0 !important;
+    margin-left: 92px;
+    height: 288px;
+    border: 1px solid #ededed;
+    margin-bottom: 58px;
+    width: 244px !important;
+    border-radius: 5px;
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0.24);
+}
+
+.black {
+    font-size: 11pt;
+    justify-content: left !important;
+    color: #464349;
+}
+
+.foto {
+    background-image: url(foto.png);
+    height: 47px;
+    background-repeat: no-repeat;
+    margin-left: 163px;
+    margin-top: -30px;
+}
+
+.new {
+    display: block;
+    margin-bottom: -87px !important;
+    width: 103px !important;
+    height: 79px !important;
+    z-index: 10;
+    position: relative;
+    float: right;
+    margin-right: -3px;
+}
+
+.mycontainer {
+    display: flex;
+    width: 80%;
+}
+
+.center_left {
+    width: 90%;
+}
+
+.center_right {
+    width: 20%;
+    margin-left: 286px;
+}
+
+.sale {
+    display: block;
+    margin-bottom: -87px !important;
+    width: 103px !important;
+    height: 79px !important;
+    z-index: 10;
+    position: relative;
+    float: left;
+    margin-right: -3px;
+}
+
+.text_right_banner {
+    font-family: OpenSansRegular;
+    color: #635f57;
+    font-size: 15pt;
+}
+
+#featured_glass_text {
+    margin-top: -400px;
+    text-align: center;
+}
+
+#right_button {
+    background: #74afc8;
+    border: 0;
+    color: white;
+    font-family: OpenSansRegular;
+    font-size: 11px;
+    width: 100px;
+    height: 30px;
+    margin-top: 300px;
+    margin-left: 61px;
+}
+.circle {
+    display: flex;
+    margin-top: 22px;
+    width: 230px;
+    box-shadow: 1px 2px 2px 1px #ededed;
+}
+
+.circle div:hover {
+    height: 16px;
+    width: 16px;
+    background: #74afc8;
+    border-radius: 8px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+}
+
+.circle div {
+    height: 16px;
+    width: 16px;
+    background: #8daf36;
+    border-radius: 8px;
+    margin-top: 13px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+}
+
+.top {
+    height: 436px;
+    transform: translateY(396px);
+    width: 230px;
+    box-shadow: 1px 2px 2px 1px #ededed;
+    margin-top: -400px;
+    background: white;
+}
+
+#blue {
+    background: #74afc7;
+    width: 230px;
+    height: 10px;
+    box-shadow: 1px 2px 2px 1px #ededed;
+    margin-top: 28px;
+}
+
+#text {
+    border: 1px #e2e2e2 solid;
+}
+
+#right_button_bottom {
+    background: #8eaf37;
+    border: 0;
+    color: white;
+    height: 30px;
+    width: 87px;
+    margin-top: 10px;
+    margin-left: 48px;
+    font-size: 13px;
+}
+
+.text1 {
+    text-transform: uppercase;
+    color:white;
+    font-size: 20px;
+    margin-top: 13px;
+}
+.footer_top {
+    background: #74afc8;
+    display: flex;
+    height: 60px;
+}
+
+#foto1 {
+    background: url(car.png);
+    background-size: cover;
+    height: 37px;
+    width: 37px;
+    margin-left: 142px;
+    margin-top: 12px;
+    transform: translateX(-100px);
+}
+
+#foto2 {
+    background: url(phone.png);
+    background-size: cover;
+    height: 37px;
+    width: 37px;
+    margin-top: 12px;
+    margin-left: 1167px;
+    transform: translateX(-400px);
+}
+
+.facebook {
+    background: #649eb6;
+    color: white;
+    font-family: OpenSansRegular;
+    height: 300px;
+    margin-left: 33px;
+}
+
+.color649eb6 {
+    background: #649eb6;
+    height: 40px;
+}
+
+.blue_text {
+    color: #b1e1f3 !important;
+    font-size: 15px;
+}
+
+.white_text {
+    color: white !important;
+    font-size: 15px;
+}
+
+.flex {
+    display: flex;
+}
+
+li {
+    color: white;
+    font-size: 15px;
+    list-style-image: url(list.png)
+}
+
+.information {
+    margin-left: 800px;
+    margin-top: -107px;
+}
+
+.contacts_us {
+    color: white;
+    font-size: 15px;
+}
+.grey_line {
+    background: #74afc8;
+    height: 1px;
+    width: 189px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#adobe {
+    float: left;
+    height: 200px;
+    margin-left: 50px;
+}
+.adobe_text {
+    margin-top: 800px;
+    justify-content: center;
+    display: flex;
+    color: white;
+    font-size: 26px;
+}
+a[href]:active {
+    color:indigo;
+}

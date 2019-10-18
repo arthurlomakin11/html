@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="ua">
+<head>
+<meta charset="windows-1251">
+<title>Кафе</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="menu">
+<center>
+<div id="h1">Кафе "Зустріч"</div>
+<div id="theme_all">
+  <div class="theme" style="background: black" onclick="black()"></div>
+  <div class="theme" style="background: #9E9E9E;" onclick="gray()"></div>
+  <div class="theme" style="background: white" onclick="white()"></div>
+</div>
+</center>
+</div>
+<div id="url"></div>
+<div class="main">
+<div class="description">
+<p>Наше кафе є у 100 країнах. Ми конкуруємо з багатьма, але вони нам не рівні. Ми маємо прекрасні апартаменти, які підійдуть кожному. М'які крісла, комфортні дивани</p>
+<p class="kava_p">У кафе "Зустріч" прямо у Вас на очах приготують каву. Кава буде булькати, виділяючи аромат пари. Взявши в рот, Ви відчуваєте смак нашого найсмачнішого капучіно. Приходьте і переконайтеся самі!</p>
+<p id="music_p">Також ми маємо атмосферну музику. Як тільки ви її почуєте, вам сподобається наше кафе. Музика є ліцензійною. Ми стараємось заради вас! Ви можете прослухати декілька композицій тут:</p>
+</div>
+<ul>
+<table>
+<tr>
+    <td><li><a><span class="author">Banks</span> — Gemini Feed</a></li></td>
+    <td><audio class="music" src="music/1.mp3" controls></audio></li></td>
+</tr>
+  <tr>
+    <td><li><a><span class="author">Champs</span> — Desire</a></li></td>
+    <td><audio class="music" controls src="music/2.mp3"></audio><td>
+</tr>
+<tr>
+    <td><li><a><span class="author">Tydi and Christopher Tin feat Dia Frampton</span> — Closing In </a></li></td>
+    <td><audio class="music" controls src="music/3.mp3"></audio><td>
+</tr>
+</table>
+</ul>
+<div>Наше меню</div>
+<input type="button" id="open" value="Відкрити" onmousedown="openDiv()">
+<input type="button" id="close" value="Закрити" onmousedown="closeDiv()">
+<div id="text"></div>
+<div id="list" class="p_first">
+<h3>Домашня суміш, 10грн</h3>
+<img src="img/coffe.png" height="160px">
+<p>Цей напой вживають у 30 країнах</p>
+<h3>Кава молоко, 202 грн</h3>
+<img src="img/coffe.jpg" height="160px">
+<p>Ми готуємо цей напой з домашніх продуктів виробництва</p>
+<h3>Кока-кола, 3грн</h3>
+<img src="img/coca.png" height="160px">
+<p>Цей напій дуже смачний і наповнений цукром</p>
+<br>
+</div>
+<script src="script.js"></script>
+</div>
+<div id="footer">Всі права захищені &copy;. Сайт належить Артуру <a href="#">sdf swedfvbesvbcn aesbnd caes</a></div>
+</body>
+</html>

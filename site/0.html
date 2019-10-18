@@ -1,0 +1,157 @@
+﻿<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Тест нашої компанії</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" href="bootstrap.css">
+<link rel="stylesheet" type="text/css" href="site_style.css">
+<style>
+input[type="radio"]{
+    border: 3px blue solid;
+    background: white;
+    height: 23px;
+    width: 23px;
+    margin-top: 29px;
+    margin-bottom: -5px;
+    -webkit-appearance: none;
+    border-radius: 37%;
+    margin-right: 5px;
+}
+input[type="radio"]:checked{
+    animation: linear a 0.3s forwards;
+}
+@keyframes a {
+    0%{
+    background: white;
+    }
+    100%{
+    background: #ffc03f;
+    }
+}
+input{
+    outline: none;
+}
+</style>
+<script language="JavaScript">
+l=0;
+function dataBase(test) {
+     var counter=0;
+     if (test.q1[0].checked) {counter++;}
+     if (test.q2[2].checked) {counter++;}
+     if (test.q3[0].checked) {counter++;}
+     if (test.q4[0].checked) {counter++;}
+     if (test.q5[1].checked) {counter++;}
+     if (test.q6[2].checked) {counter++;}
+     if (test.q7[1].checked) {counter++;}
+     if (test.q8[0].checked) {counter++;}
+     if (test.q9[1].checked) {counter++;}
+     if (test.q10[2].checked) {counter++;}
+   if (l==0)
+     {
+   counter=counter;
+       }
+       else
+       {
+       counter=0;
+       }
+       l=l+1;
+     document.test.display.value = "Ви заробили " + counter + " з 10 балів!";
+     alert("Ви заробили " + counter + " з 10 балів!")
+}
+</script>
+</head>
+<body style="background: #649eb6;">
+<div class="row menu">
+        <div class="col-6 text-center top_menu_text"><a href="index.html" style="font-size: 12px;">Головна</a></div>
+        <div class="col-6 text-center top_menu_text"><a href="contacts.html" style="font-size: 12px;">Контакти</a></div>
+    </div>
+<center>
+<form method="post" name="test" style="margin-top: 0px; transform: translate(0px, 0px); margin-right: 0px;">
+<h2>Тест нашої компанії</h2>
+<hr width="175">
+<h3>1. Ціна нашої доставки:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q1" value="11" type="radio">Безкоштовно
+<br>
+<input name="q1" value="12" type="radio">100$
+<br>
+<input name="q1" value="13" type="radio">5$
+</strong></p>
+</div><hr>
+<h3>2. Ціни в нашій компанії:</h3>
+<div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q2" value="21" type="radio">Великі<br>
+<input name="q2" value="22" type="radio">Найвищі<br>
+<input name="q2" value="23" type="radio">Найменші
+ 
+</strong></p>
+</div><hr>
+<h3>3. Ми маємо:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q3" value="31" type="radio">Найкращі окуляри<br>
+<input name="q3" value="32" type="radio">Найгіршу доставку<br>
+<input name="q3" value="33" type="radio">Найдовше обслуговування
+</strong></p>
+</div><hr>
+<h3>4. Який найліпший виробник окулярів:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q4" value="41" type="radio">Ray-Ban<br>
+<input name="q4" value="42" type="radio">Oakley<br>
+<input name="q4" value="43" type="radio">Uvex
+</strong></p>
+</div><hr>
+<h3>5. Один із наших філіалів знаходиться в:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q5" value="51" type="radio">Японії<br>
+<input name="q5" value="52" type="radio">Китаї<br>
+<input name="q5" value="53" type="radio">Ватикані
+ 
+</strong></p>
+</div><hr>
+<h3>6. Як часто потрібно чистити скло на окулярах:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q6" value="61" type="radio">Не чистити<br>
+<input name="q6" value="62" type="radio">3 рази на день<br>
+<input name="q6" value="63" type="radio">Залежить від того, як ними користуватися
+</strong></p>
+</div><hr>
+<h3>7. Наша компанія працює з:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q7" value="71" type="radio">1995 року<br>
+<input name="q7" value="72" type="radio">2019 року<br>
+<input name="q7" value="73" type="radio">2008 року
+</strong></p>
+</div><hr>
+<h3>8. З якою компанією ми співпрацюємо:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q8" value="81" type="radio">Adobe<br>
+<input name="q8" value="82" type="radio">Apple<br>
+<input name="q8" value="83" type="radio">Microsoft
+</strong></p>
+</div><hr>
+<h3>9. Ми обробляємо замовлення протягом:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q9" value="91" type="radio">17 хвилин<br>
+<input name="q9" value="92" type="radio">15 хвилин<br>
+<input name="q9" value="92" type="radio">20 хвилин
+</strong></p>
+</div><hr>
+<h3>10. Здоровій людині треба перевіряти зір:</h3><div align="left"><p style="margin-left: 100px;"><strong>
+<input name="q10" value="101" type="radio">2 рази на рік<br>
+<input name="q10" value="102" type="radio">1 раз за життя<br>
+<input name="q10" value="103" type="radio">1 раз на рік
+</strong></p>
+</div>
+<div align="left"><p style="margin-left: 100px;"><strong>
+
+</strong></p>
+</div>
+<div align="left"><p style="margin-left: 100px;"><strong>
+
+</strong></p>
+</div>
+</strong></p>
+</div>
+<table>
+<tbody><tr>
+<td colspan="3"><div align="center"><p><strong><hr>Натисніть на кнопку для перевірки:</strong></p></div></td>
+</tr>
+<tr align="center">
+<td><strong><input name="check" onclick="dataBase(this.form)" value=" Підрахувати бали " type="button" style="background: brown; color: white; height: 35px; border-radius: 12px; border: 0;margin-left: 23px;"></strong></td>
+<td><strong><input cols="5" name="display" rows="1" wrap="VIRTUAL" style="height: 30px; border: 0; background: transparent; width: 214px; color: black; margin-left: 10px;" disabled></strong></td>
+</tr>
+</tbody></table>
+</form></center>
+ <button oncklick="b()">vrvrv</button>
+</body></html>

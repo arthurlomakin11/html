@@ -1,0 +1,21 @@
+.menu {
+    width: 100%;
+    background: brown;
+    margin: 0;
+}
+.top_menu_text {
+    border: 0;
+    width: 100%;
+}
+a {
+    color: white;
+}
+a:hover {
+    color: #007bff;
+    text-decoration: none;
+}
+.footer_main {
+    text-align: center;
+    background: #d89700;
+    margin-top: 117px;
+}

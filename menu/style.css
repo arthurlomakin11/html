@@ -1,0 +1,174 @@
+@font-face{
+    src: url("GOTHIC.TTF");
+    font-family: "gothic";
+}
+html{
+    overflow-y: scroll;
+    font-family: "gothic";
+}
+#h1{
+    background: rgb(63, 193, 255);
+    font-size: 50px;
+    border-radius: 10px;
+    padding: 20px;
+    height: 33px;
+    top: 0px;
+}
+#list{
+    display: none;
+}
+#open{
+    border: 0px;    
+    border-radius: 5px;
+    background: #57FF12;
+}
+#close{
+    border: 0px;
+    border-radius: 5px;
+    background: red;
+    display: none;
+}
+#theme_all{
+       display: flex;
+    padding: 17px;
+    background: rgb(9, 255, 141);
+    width: 120px;
+    border-radius: 10px;
+    align-items: center;
+    margin-top: -67px;
+    height: 24px;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin-left: -1201px;
+}
+.theme{
+    width: 76px;
+    height: 50px;
+    margin: 8px;
+    border-radius: 2px;
+}
+input {
+    margin-top: 5px;
+    margin-left: 5px;
+}
+#open:hover {
+    box-shadow: 0px 1px 20px green;
+    transition: 200ms;
+}
+#open:not(:hover) {
+    transition: 200ms;
+}
+#close:hover {
+    box-shadow: 0px 1px 20px red;
+    transition: 200ms;
+}
+#close:not(:hover) {
+    transition: 200ms;
+}
+img{
+    border-radius: 10px;
+}
+img:hover{
+    transition: 300ms;
+    opacity: 0.5;
+    border-radius: 5px;
+}
+img:not(:hover){
+    transition: 300ms;
+    border-radius: 19px;
+}
+body {
+    line-height: 1.6em;
+    margin: 0;
+}
+p {
+    color: #007e7e;
+}
+.kava_p {
+    background: rgba(241, 116, 8, 0.28);
+    padding: 10px;
+    border-radius: 8px;
+    border-width: 5px;
+    border-color: black;
+    border-style: dashed;
+    margin: 30px;
+    border-spacing: 9px;
+    background-image: url(img/coca_c.png);
+    background-repeat: no-repeat;
+    background-origin: border-box;
+}
+#list p {
+    font-size: 15px;
+}
+#music_p:hover{
+    outline: 3px dashed red;
+    transition: 200ms;
+}
+#music_p:not(:hover){
+    outline: 2px dotted gray;
+    transition: 200ms;
+}
+.p_first {
+    border: #007e7e solid 3px;
+    border-radius: 10px;
+    width: 69%;
+    margin: 0 auto;
+    margin-top: 5px;
+    padding: 10px;
+    text-align: center;
+    background-image: url(img/coffe.jpg);
+    background-size: cover;
+}
+.description p{
+     margin: 20px;
+     padding: 10px;
+}
+.p_first p{
+     color: #d12c47;
+}
+.author{
+    color: red;
+    font-style: italic;
+    font-weight: bold;
+}
+.menu{
+    position: fixed;
+    width: 100%;
+    z-index: 100000;
+    top: 0;
+}
+.main{
+    margin-top: 75px;
+}
+#url {
+   position: fixed;
+   top:100;
+   right: 10px;
+   background:red;
+}
+#footer {
+    background: #DAB500;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 47%;
+    letter-spacing: 8px;
+    height: 19px;
+    padding-bottom: 2px;
+}
+a:hover{
+    color:black;
+}
+body::-webkit-scrollbar {
+    width: 1em;
+}
+ 
+body::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+}
+ 
+body::-webkit-scrollbar-thumb {
+  background-color: darkgrey;
+  outline: 1px solid slategrey;
+}

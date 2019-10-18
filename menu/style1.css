@@ -1,0 +1,76 @@
+
+@font-face{
+    src: url("GOTHIC.TTF");
+    font-family: "gothic";
+}
+html{
+    overflow-y: scroll;
+    font-family: "gothic";
+}
+#h1{
+    background: rgb(63, 193, 255);
+    width:482px;
+    font-size:50px;
+    border-radius: 10px;
+}
+#list{
+    display: none;
+}
+#open{
+    border: 0px;    
+    border-radius: 5px;
+    background: #57FF12;
+}
+#close{
+    border: 0px;
+    border-radius: 5px;
+    background: red;
+    display: none;
+}
+#theme_all{
+    display: flex;
+    padding: 17px;
+    background: rgb(63, 193, 255);
+    width: 120px;
+    border-radius: 10px;
+    align-items: center;
+    margin-top: -58px;
+    height: 24px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+.theme{
+    width: 76px;
+    height: 50px;
+    margin: 8px;
+    border-radius: 2px;
+}
+input {
+    margin-top: 5px;
+}
+#open:hover {
+    box-shadow: 0px 1px 20px green;
+    transition: 200ms;
+}
+#open:not(:hover) {
+    transition: 200ms;
+}
+#close:hover {
+    box-shadow: 0px 1px 20px red;
+    transition: 200ms;
+}
+#close:not(:hover) {
+    transition: 200ms;
+}
+img{
+    border-radius: 10px;
+}
+img:hover{
+    transition: 300ms;
+    opacity: 0.5;
+    border-radius: 5px;
+}
+img:not(:hover){
+    transition: 300ms;
+    border-radius: 10px;
+}

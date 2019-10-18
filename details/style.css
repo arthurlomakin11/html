@@ -1,0 +1,18 @@
+div {
+	height: 30px;
+	overflow: hidden;
+	transition: .7s;
+}
+#close {
+	display: none;
+}
+#menu {
+	display: flex;
+	justify-content: space-around;
+}
+#menu div {
+	border: 3px dashed transparent;
+}
+#menu div:hover {
+	border: 3px dashed red;
+}

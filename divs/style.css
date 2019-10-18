@@ -1,0 +1,41 @@
+::selection{
+	background: red;
+}
+body {
+	margin: 0;
+}
+#menu {	
+	background: rgb(94, 230, 120);
+	display:flex;
+	justify-content: space-around;
+	position:fixed;
+	top:0;
+	left: 20px;
+    	right: 20px;
+    	border-radius: 10px;
+	height: 55px;
+    	align-items: center;	
+}
+.punkt {
+	text-decoration:none;
+	color: rgb(255, 252, 232);
+	transition: 0.5s;
+	padding:10px;
+	border-radius: 5px;
+}
+.punkt:hover {
+	background: rgb(31, 199, 65);
+	transition: 0.5s;
+}
+#main {
+	margin:20px;
+	margin-top: 62px;
+	padding:20px;
+	background: rgb(94, 230, 120);
+	border-radius:20px;
+	
+}
+* {
+	font-family: sans-serif;
+	text-align: justify;
+}
